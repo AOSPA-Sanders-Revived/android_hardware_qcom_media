@@ -1,0 +1,15 @@
+cc_library_shared {
+    name: "libc2dcolorconvert",
+    vendor: true,
+    srcs: ["C2DColorConverter.cpp"],
+    local_include_dirs: ["."],
+    shared_libs: [
+        "liblog",
+        "libdl",
+    ],
+    header_libs: [
+        "display_headers",
+        "libutils_headers",
+        "qti_kernel_headers",
+    ],
+}
